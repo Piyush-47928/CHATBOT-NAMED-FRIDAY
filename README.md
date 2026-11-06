@@ -40,6 +40,7 @@ CHATBOT-NAMED-FRIDAY/
 │
 ├── WITHOUT_API
 ├── OPEN_API_KEY
+├── RoboticAI
 └── README.md          # Project documentation
 
 ```
